@@ -1,0 +1,5 @@
+openai
+python-dotenv
+chromadb
+tokenizers<1
+numpy
